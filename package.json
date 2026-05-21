@@ -1,0 +1,20 @@
+{
+  "name": "shell-ai",
+  "version": "1.0.0",
+  "description": "CLI helper that translates natural language into shell commands using BCAI",
+  "main": "index.js",
+  "bin": {
+    "shell-ai": "./index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "16.4.5",
+    "express": "4.21.0",
+    "readline-sync": "1.4.10",
+    "undici": "^6.19.2"
+  }
+}
